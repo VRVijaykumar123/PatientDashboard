@@ -1,0 +1,14 @@
+:root {
+  --accent: #0d6efd;
+}
+html,body { height: 100%; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.sidebar {
+  width: 260px;
+}
+.list-group-item.active {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.card-title { font-weight: 600; }
+#patient-name { font-size: 1.5rem; }
